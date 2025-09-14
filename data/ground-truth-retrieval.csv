@@ -1,0 +1,776 @@
+id,question
+1,What muscles are primarily targeted during a push-up?
+1,Can you describe the proper hand positioning for performing a push-up?
+1,How should my body alignment be while doing a push-up?
+1,What specific instructions should I follow for lowering my chest during the exercise?
+1,Is there a recommended form to maintain while pressing back up in a push-up?
+2,What type of exercise are Pull-Ups considered?
+2,What equipment do I need to perform Pull-Ups?
+2,Which muscle groups are primarily worked during Pull-Ups?
+2,Can you provide the step-by-step instructions for doing a Pull-Up correctly?
+2,How should I maintain control while lowering myself during a Pull-Up?
+3,What is the proper grip for performing a chin-up?
+3,Which muscle groups are primarily used during chin-ups?
+3,Can you describe the starting position and movement for this exercise?
+3,How should I lower my body after pulling up to the bar?
+3,What equipment do I need to perform chin-ups effectively?
+4,What muscles are targeted by the Dumbbell Bench Press?
+4,What equipment do I need for the Dumbbell Bench Press?
+4,Can you explain the proper form for doing a Dumbbell Bench Press?
+4,What body part does the Dumbbell Bench Press primarily work on?
+4,Is the Dumbbell Bench Press a push or pull exercise?
+5,What is the primary muscle group targeted during the Barbell Back Squat?
+5,Can you describe the correct posture for the Barbell Back Squat?
+5,What equipment do I need to perform the Barbell Back Squat?
+5,How should I position my knees while doing the Barbell Back Squat?
+5,What type of activity is the Barbell Back Squat categorized under?
+6,What equipment do I need for the Front Squat exercise?
+6,Which muscle groups are primarily activated while performing Front Squats?
+6,Can you explain the proper form for keeping my torso upright during the Front Squat?
+6,How should I position my elbows when I perform a Front Squat?
+6,What is the correct way to stand up from the squat position in the Front Squat?
+7,What equipment do I need to perform the Goblet Squat?
+7,Which muscle groups are activated during the Goblet Squat?
+7,Can you explain the proper form for the Goblet Squat?
+7,How do I ensure my knees are positioned correctly during the Goblet Squat?
+7,What is the primary focus when pushing off the ground in a Goblet Squat?
+8,What is the primary muscle group worked during the Barbell Deadlift?
+8,How should I position the barbell before starting the lift?
+8,What is the correct form for gripping the barbell?
+8,What should I do with my glutes during the lift?
+8,How do I ensure a safe return to the starting position after completing the lift?
+9,What equipment do I need for the Romanian Deadlift?
+9,Which body parts are primarily worked during the Romanian Deadlift?
+9,Can you explain the correct form for performing the Romanian Deadlift?
+9,What type of exercise is the Romanian Deadlift classified as?
+9,How do I ensure I'm engaging my hamstrings properly while performing this exercise?
+10,What is the primary muscle group worked during the Kettlebell Swing?
+10,Can you explain the initial step of starting the Kettlebell Swing?
+10,How should I position my body during the Kettlebell Swing to maximize effectiveness?
+10,What role do the glutes play in the execution of the Kettlebell Swing?
+10,Is the Kettlebell Swing considered a power exercise?
+11,What type of exercise is the Kettlebell Snatch classified as?
+11,Which body parts does the Kettlebell Snatch activate?
+11,What type of equipment do I need to perform the Kettlebell Snatch?
+11,Can you describe the main steps involved in executing the Kettlebell Snatch?
+11,What are the key muscle groups worked by the Kettlebell Snatch exercise?
+12,What muscles are primarily activated during the Kettlebell Clean & Press exercise?
+12,Can you describe the proper technique for cleaning the bell to the rack position?
+12,What body parts does the Kettlebell Clean & Press work on?
+12,What type of activity is the Kettlebell Clean & Press classified as?
+12,How should I position my body when pressing the kettlebell overhead?
+13,What is the primary equipment needed to perform the Dumbbell Thruster?
+13,Which muscle groups are activated when doing a Dumbbell Thruster?
+13,Can you describe the movement sequence for the Dumbbell Thruster?
+13,Is the Dumbbell Thruster considered a power exercise or a different type?
+13,What body parts does the Dumbbell Thruster target during the workout?
+14,What is the primary purpose of performing a Barbell Thruster?
+14,Which muscle groups are primarily targeted when doing a Barbell Thruster?
+14,Can you detail the steps involved in executing a Barbell Thruster correctly?
+14,What type of equipment do I need to correctly perform a Barbell Thruster?
+14,Is the Barbell Thruster classified as a strength or power exercise?
+15,What equipment do I need for the Overhead Press exercise?
+15,Which muscle groups are primarily worked during the Overhead Press?
+15,What should I do with my body while performing the press?
+15,How should I position my body at the lockout phase of the Overhead Press?
+15,What body part does the Overhead Press mainly target?
+16,What type of activity is the Push Press exercise classified as?
+16,Which equipment do I need for performing a Push Press?
+16,What body part does the Push Press primarily target?
+16,What muscle groups are activated during the Push Press?
+16,Can you explain the proper technique for executing a Push Press?
+17,What is the primary body part worked during the Walking Lunge exercise?
+17,"Can I use weights while doing the Walking Lunge, and if so, what types?"
+17,What is the correct form for the Walking Lunge regarding knee and torso position?
+17,What muscles are activated when performing a Walking Lunge?
+17,What should I focus on to maintain balance during the Walking Lunge?
+18,What equipment do I need for the Bulgarian Split Squat?
+18,Which muscles are worked during the Bulgarian Split Squat?
+18,Can you describe how I should position my body while performing this exercise?
+18,What type of exercise is the Bulgarian Split Squat classified as?
+18,What is the primary focus when standing back up from the split squat?
+19,What equipment do I need for the Step-Up (Loaded) exercise?
+19,Which muscle groups are primarily activated during the Step-Up (Loaded)?
+19,Can you explain the proper form for performing a Step-Up (Loaded)?
+19,How do I control my descent when completing a Step-Up (Loaded)?
+19,Is there a specific way to position my body during the Step-Up (Loaded)?
+20,What equipment do I need to perform the Hip Thrust exercise?
+20,Which muscle groups are targeted when doing the Hip Thrust?
+20,Can you explain the proper form for the Hip Thrust?
+20,Is this exercise primarily for the upper or lower body?
+20,What type of activity is the Hip Thrust classified as?
+21,What are the specific muscle groups activated during the Glute Bridge exercise?
+21,"Can I perform the Glute Bridge using just my body weight, or do I need a barbell?"
+21,What is the correct stance for my feet when doing the Glute Bridge?
+21,How long should I hold the glute squeeze at the top of the Glute Bridge?
+21,What should I do with my pelvis during the Glute Bridge movement?
+22,What is the primary muscle group targeted by the calf raise exercise?
+22,Which equipment can be used for the calf raise: bodyweight or dumbbells?
+22,Can you explain the correct starting position for performing a calf raise?
+22,What should I do at the top of the calf raise motion?
+22,Is it necessary to bounce at the bottom of the calf raise when lowering my heels?
+23,What muscle groups does the Bent-Over Row activate?
+23,What is the correct body position for performing a Bent-Over Row?
+23,Which equipment is recommended for the Bent-Over Row exercise?
+23,What type of activity is the Bent-Over Row classified as?
+23,How should I control the weights during the Bent-Over Row?
+24,What is the correct position for my knee and hand while performing the Single-Arm DB Row?
+24,Which muscle groups are primarily engaged during the Single-Arm DB Row?
+24,How should I maintain my spine during the exercise to avoid injury?
+24,Can you explain the movement sequence I should follow with the dumbbell?
+24,What equipment do I need to perform the Single-Arm DB Row effectively?
+25,What equipment do I need for the Inverted Row exercise?
+25,Which muscle groups are primarily activated during the Inverted Row?
+25,Can you describe the proper form for performing an Inverted Row?
+25,Is the Inverted Row more beneficial for the upper body or lower body?
+25,What type of activity does the Inverted Row fall under?
+26,What are the main muscle groups worked during the Farmer's Carry?
+26,How should I hold my body while performing the Farmer's Carry?
+26,What type of equipment do I need for the Farmer's Carry exercise?
+26,Can you provide the step-by-step instructions for executing the Farmer's Carry?
+26,What type of fitness activity is the Farmer's Carry classified as?
+27,What is the primary equipment used for the Sled Push exercise?
+27,Which body parts are primarily targeted during the Sled Push?
+27,Can you describe the proper body position to maintain during the Sled Push?
+27,What is the recommended angle to lean forward while performing the Sled Push?
+27,Which muscle groups are activated when doing the Sled Push?
+28,What equipment do I need for the Sled Drag (Backward) exercise?
+28,Which muscle groups are activated when performing the Sled Drag (Backward)?
+28,What is the proper posture while doing the Sled Drag (Backward)?
+28,How should I pace myself during the Sled Drag (Backward)?
+28,What is the specific body part targeted by the Sled Drag (Backward) exercise?
+29,What are the main muscle groups activated during the Medicine Ball Slam exercise?
+29,Can you explain the correct technique to perform a Medicine Ball Slam?
+29,What equipment do I need to do a Medicine Ball Slam?
+29,Is the Medicine Ball Slam considered a power exercise?
+29,Which body part does the Medicine Ball Slam primarily engage?
+30,What is the primary motion involved in the Wall Ball exercise?
+30,Which muscle groups are primarily worked during this exercise?
+30,Can you describe the correct starting position for the Wall Ball?
+30,What equipment is necessary to perform the Wall Ball?
+30,How does the Wall Ball contribute to full-body strength?
+31,What are the main movements involved in performing a Burpee?
+31,Which muscle groups are activated when doing a Burpee?
+31,Do I need any equipment to perform a Burpee?
+31,How should I maintain my breathing while doing a Burpee?
+31,Is the Burpee considered a full body exercise?
+32,What type of exercise is a Box Jump classified as?
+32,Which equipment do I need to perform a Box Jump?
+32,What body parts are primarily worked by Box Jumps?
+32,Can you explain the proper form for executing a Box Jump?
+32,What muscle groups are activated during Box Jumps?
+33,What muscles are primarily activated during the Broad Jump exercise?
+33,How do I properly perform the Broad Jump?
+33,Is any equipment needed for the Broad Jump?
+33,What type of activity is the Broad Jump classified as?
+33,What should I do after landing the jump?
+34,What is the primary focus of the Jump Squat exercise?
+34,Which muscle groups are engaged when performing Jump Squats?
+34,What type of equipment do I need for Jump Squats?
+34,Can you explain the proper technique for landing after the jump?
+34,Is the Jump Squat considered a power exercise?
+35,What is the proper starting position for the Renegade Row exercise?
+35,Which muscle groups are primarily activated during this exercise?
+35,How do I perform the row without twisting my body?
+35,"Is this exercise suitable for beginners, or should I have prior experience?"
+35,Do I need any special equipment besides dumbbells for the Renegade Row?
+36,What is the primary focus of the Battle Rope Waves exercise?
+36,Which muscle groups are activated during the Battle Rope Waves routine?
+36,How should I position my body while performing the Battle Rope Waves?
+36,What technique should I use for generating the waves with the ropes?
+36,What type of intervals should I aim for when doing Battle Rope Waves?
+37,What is the starting position for the Turkish Get-Up exercise?
+37,Which equipment is needed to perform the Turkish Get-Up?
+37,What are the main muscle groups worked during the Turkish Get-Up?
+37,How should the Turkish Get-Up be performed in terms of movement sequence?
+37,What is the importance of wrist stacking during the exercise?
+38,What is the Pallof Press and how does it help in strengthening my core?
+38,Can you explain the correct stance and positioning for the Pallof Press?
+38,What muscle groups are activated during the Pallof Press exercise?
+38,How do I properly perform the Pallof Press to ensure I resist rotation?
+38,How long should I hold the position at full arms-length during the Pallof Press?
+39,What are the main muscle groups activated during the plank exercise?
+39,How should I position my elbows while performing a plank?
+39,What is the recommended breathing technique while holding a plank?
+39,How can I ensure my body remains in a straight line during this exercise?
+39,What should I do with my glutes while holding the plank position?
+40,What is the main focus of the Side Plank exercise?
+40,Can you explain how to properly position my elbow during the Side Plank?
+40,What muscles are primarily engaged when performing a Side Plank?
+40,How long should I hold the Side Plank for optimal effectiveness?
+40,What should I avoid doing to maintain proper form in the Side Plank?
+41,What is the Hollow Hold exercise designed to strengthen?
+41,What equipment do I need to perform the Hollow Hold?
+41,Can you describe the proper form for the Hollow Hold?
+41,How should I breathe while performing the Hollow Hold?
+41,Which muscle groups are activated during the Hollow Hold?
+42,What is the primary focus of the Dead Bug exercise?
+42,Which muscle groups are targeted when performing the Dead Bug?
+42,Can I do the Dead Bug without any equipment?
+42,What position should my arms and knees be in at the start of the exercise?
+42,How do I ensure proper form during the Dead Bug to protect my spine?
+43,What is the main purpose of the Bird Dog exercise?
+43,Which muscles does the Bird Dog primarily activate?
+43,How should my body be positioned during the Bird Dog exercise?
+43,What type of exercise is the Bird Dog classified as?
+43,What equipment do I need to perform the Bird Dog exercise?
+44,What equipment is needed to perform the Copenhagen Plank?
+44,Which muscle groups are primarily activated during the Copenhagen Plank?
+44,Can you explain how to position my body during the Copenhagen Plank hold?
+44,How should I maintain my pelvis while performing the exercise?
+44,For how long should I aim to hold the Copenhagen Plank?
+45,What is the primary purpose of the Couch Stretch exercise?
+45,Which equipment do I need to perform the Couch Stretch?
+45,What muscle groups are primarily activated by the Couch Stretch?
+45,Can you explain the proper body positioning for the Couch Stretch?
+45,How should I breathe while holding the Couch Stretch?
+46,What is the proper position for performing the Half-Kneeling Hip Flexor Stretch?
+46,How long should I hold the stretch for optimal benefits?
+46,Which muscle groups does this exercise specifically target?
+46,Do I need any equipment to perform the Hip Flexor Stretch?
+46,What should I avoid doing to ensure correct form during the stretch?
+47,What is the correct position to start the Hamstring Stretch with a strap?
+47,How should I use the strap while performing the supine hamstring stretch?
+47,What is the goal of pulling the leg during the stretch?
+47,How should I maintain my pelvis while doing this exercise?
+47,Is it important to focus on my breathing during the Hamstring Stretch?
+48,What is the main purpose of the Calf Stretch (Wall) exercise?
+48,Which muscles are targeted during the Calf Stretch (Wall)?
+48,How do you properly perform the Calf Stretch (Wall) exercise?
+48,What body part does the Calf Stretch (Wall) specifically focus on?
+48,How long should you hold the Calf Stretch (Wall) position?
+49,What is the name of the exercise that targets the ankle joint and calf?
+49,What type of activity is Ankle Dorsiflexion Mobilization?
+49,Do I need any equipment to perform this exercise?
+49,How should I position my front foot during the exercise?
+49,How many repetitions should I perform per side?
+50,What position should I start in for the 90/90 Hip Switch exercise?
+50,How do I perform the knee switch while maintaining good form?
+50,What additional movement can I incorporate to enhance external rotation?
+50,Which muscle groups are primarily activated during this exercise?
+50,What type of equipment do I need to perform the 90/90 Hip Switch?
+51,What are the primary muscle groups targeted by the World's Greatest Stretch?
+51,What equipment do I need to perform the World's Greatest Stretch?
+51,Can you guide me through the steps of the World's Greatest Stretch?
+51,"Is the World's Greatest Stretch suitable for the full body, and if so, how?"
+51,What type of exercise is the World's Greatest Stretch classified as?
+52,What position should I be in to perform the Open-Book Thoracic Rotation?
+52,Which equipment do I need for the Open-Book Thoracic Rotation exercise?
+52,What body part does the Open-Book Thoracic Rotation primarily target?
+52,What specific muscle groups are activated during this exercise?
+52,How do I breathe while performing the Open-Book Thoracic Rotation?
+53,What is the main purpose of the Cat-Camel exercise?
+53,How should I position my body during the Cat-Camel exercise?
+53,What muscle groups does the Cat-Camel target?
+53,Is there any equipment needed for the Cat-Camel exercise?
+53,How should I move my spine while performing the Cat-Camel?
+54,What is the proper grip width for performing Shoulder Dislocates with a PVC?
+54,Can you describe the movement trajectory for the Shoulder Dislocates exercise?
+54,Which muscle groups are primarily activated during the Shoulder Dislocates?
+54,What type of equipment do I need to perform this exercise?
+54,"How should I feel during the exercise, and what should I avoid to prevent pain?"
+55,What is the primary purpose of the Doorway Pec Stretch?
+55,What equipment do I need to perform this stretch effectively?
+55,Can you explain the correct position for my elbows during this stretch?
+55,How should I breathe while holding the Doorway Pec Stretch?
+55,What muscle groups are primarily targeted by this exercise?
+56,What is the proper starting position for the Adductor Rock-Back exercise?
+56,How many pulses should I perform on each side during this exercise?
+56,Which muscle groups are primarily activated when doing the Adductor Rock-Back?
+56,"Is a mat necessary for performing the Adductor Rock-Back, or can it be done on a different surface?"
+56,What type of mobility does the Adductor Rock-Back exercise focus on?
+57,What is Pigeon Pose primarily used for in terms of fitness?
+57,Which muscle groups are targeted when performing the Pigeon Pose?
+57,Can I do Pigeon Pose without any special equipment?
+57,What specific body parts does Pigeon Pose focus on?
+57,What are the key steps to properly execute the Pigeon Pose?
+58,What is the primary purpose of the Child’s Pose with Lat Reach exercise?
+58,Which specific muscle groups are activated during this stretch?
+58,What type of equipment do I need for this exercise?
+58,Can you explain the steps I should follow to perform this stretch correctly?
+58,How does slow nasal breathing contribute to this exercise?
+59,What is the primary purpose of the Thread the Needle exercise?
+59,Which body part does this exercise primarily target?
+59,What type of equipment do I need to perform this exercise?
+59,Can you describe the proper position to start the Thread the Needle?
+59,How do I ensure I'm executing the rotation correctly during the exercise?
+60,What is the target heart rate or RPE for the 4x4 VO2max intervals in this exercise?
+60,How long should I warm up before starting the 4x4 intervals?
+60,What should I do during the recovery periods between the intervals?
+60,Which muscle groups are primarily activated while performing this exercise?
+60,How long should I cool down after completing the workout?
+61,What is the recommended warm-up duration before starting the 5x3 VO2max intervals?
+61,How long should each interval last during the workout?
+61,What should my effort level be during the very hard intervals?
+61,How much rest time should I take between each of the VO2max intervals?
+61,What is the cooldown duration recommended after completing the intervals?
+62,What does the workout consist of regarding the duration of hard and easy intervals?
+62,Which muscle groups are primarily targeted during this running exercise?
+62,What equipment do I need to perform the 6x2 interval running workout?
+62,Is there a specific warm-up recommended before starting this exercise?
+62,How should I maintain my performance throughout the intervals during the workout?
+63,What is the proper warm-up routine before starting the 10x1 interval running exercise?
+63,How should I manage my pace during the 1-minute all-out intervals for this workout?
+63,Can you explain how to maintain crisp technique while running at an RPE of 9-10?
+63,What are the specific muscle groups that are heavily activated during this exercise interval?
+63,How important is the cooldown period after completing the 10x1 running workout?
+64,What is the purpose of the 15x30s On/30s Off running exercise?
+64,Which muscle groups are primarily engaged during this running workout?
+64,What should I focus on to avoid blowing up early in the interval training?
+64,How important is warming up and cooling down for this exercise?
+64,What type of equipment can I use for this interval running workout?
+65,What warm-up exercises should I do before starting the Tabata running session?
+65,How do I structure the 8x20/10 intervals during the workout?
+65,How long should I rest between each round of Tabata intervals?
+65,Can this exercise be performed on a treadmill as well as on a track?
+65,What muscle groups will be activated during this running workout?
+66,What is the recommended incline for the hill repeats during running?
+66,How long should each uphill sprint last in the hill repeats exercise?
+66,What type of recovery is suggested after each sprint in this workout?
+66,Which muscle groups are primarily activated during this hill repeats exercise?
+66,What is the primary equipment needed for performing hill repeats as described?
+67,What is the main goal of the 6-min Time Trial for running?
+67,How should I properly warm up before starting the time trial exercise?
+67,Which muscle groups does this running exercise primarily activate?
+67,What metrics should I record during the time trial on the treadmill or track?
+67,"Is a cool down necessary after completing the 6-min Time Trial, and if so, what should it involve?"
+68,What is the duration of the Fartlek run on the treadmill or track?
+68,How should I alternate my speed during the Fartlek exercise?
+68,What muscle groups are primarily engaged during the Fartlek exercise?
+68,"Is it necessary to warm up before starting the Fartlek run, and if so, how?"
+68,Can I modify the terrain while performing the Fartlek exercise?
+69,What is the purpose of the 200 m jog between each 400 m rep?
+69,Can you explain the proper warm-up routine before starting this workout?
+69,How should I cool down after completing the intervals?
+69,What are the specific muscle groups targeted during this running exercise?
+69,How do I determine my 3k race pace for the intervals?
+70,What is the ideal pace for each 800m interval in this running workout?
+70,How should I structure my warm-up and cool-down for this exercise?
+70,"What type of terrain is best for this interval running session, a track or a treadmill?"
+70,How long should the recovery jog be between each 800m interval?
+70,Which muscle groups will be primarily engaged during this running workout?
+71,What is the purpose of the VO2 Ramp to Failure exercise for running?
+71,How should I warm up before starting the VO2 Ramp to Failure exercise?
+71,How do I determine when to stop the exercise during the ramp?
+71,What muscle groups are primarily worked during this running exercise?
+71,What equipment do I need to perform the VO2 Ramp to Failure exercise?
+72,What is the duration of each interval in the Cycling – Road/BikeErg – 4x4 VO2max Intervals workout?
+72,How long should I warm up before starting the intervals?
+72,What heart rate percentage should I aim for during the intervals?
+72,What muscle groups are primarily activated during this exercise?
+72,How long should I cool down after completing the workout?
+73,What is the correct duration for the warm-up before starting the 5x3 VO2max intervals?
+73,How long should each interval last during the cycling workout?
+73,"What should my effort level be during the intervals, expressed in RPE?"
+73,How long is the recovery period between each of the 3-minute intervals?
+73,What type of muscle groups does this exercise predominantly target?
+74,What is the duration of each hard interval in the cycling exercise?
+74,How should I recover between each hard effort in this workout?
+74,Which muscle groups are primarily activated during this cycling workout?
+74,What is the recommended intensity for the hard intervals?
+74,What equipment do I need to perform this cycling workout?
+75,What is the purpose of the 10x1 On/1 Off cycling workout?
+75,Which muscle groups are activated during this cycling exercise?
+75,What equipment do I need to perform the BikeErg workout?
+75,How should I pace myself during the all-out intervals?
+75,What should I include in my warm-up and cool-down for this session?
+76,What is the total duration of the cycling session if I include the warm-up and cool-down?
+76,How should I maintain my cadence during the hard intervals of this exercise?
+76,Which muscle groups are specifically activated during this cycling workout?
+76,What should I do to avoid blowing up early in the 15x30s intervals?
+76,"Can I use a regular bike, or is a BikeErg recommended for this exercise?"
+77,What is the specific duration of each interval and rest period in the Cycling – Road/BikeErg – Tabata 8x20/10 exercise?
+77,"How many rounds of the exercise should I perform, and what is the recommended rest time between rounds?"
+77,Which muscle groups are primarily activated during the Cycling – Road/BikeErg – Tabata 8x20/10 workout?
+77,What type of equipment do I need to perform the Cycling – Road/BikeErg – Tabata 8x20/10 exercise?
+77,What is the importance of warming up before starting the Cycling – Road/BikeErg – Tabata 8x20/10 workout?
+78,What is the correct incline percentage I should aim for during the hill repeats?
+78,How long should each uphill sprint last during this cycling exercise?
+78,What is the recommended recovery time between the sprints?
+78,Which muscle groups will be engaged while performing this exercise?
+78,Can you suggest the proper posture I should maintain while cycling uphill?
+79,What is the purpose of the Cycling – Road/BikeErg – VO2max 6-min Time Trial exercise?
+79,Which muscle groups does the 6-min Time Trial primarily target?
+79,How should I prepare before starting the Cycling – Road/BikeErg – VO2max Time Trial?
+79,What metrics should I record during the Time Trial?
+79,How should I cool down after completing the 6-min Time Trial?
+80,What is the duration of the Cycling – Road/BikeErg – Fartlek exercise?
+80,How long should the fast and easy intervals be during the workout?
+80,Which muscle groups are activated while performing this exercise?
+80,"Is a warm-up necessary before starting the Fartlek workout, and if so, what should it involve?"
+80,What type of bike should I use for this specific exercise?
+81,What is the warm-up duration recommended before starting the 12x400m cycling workout?
+81,How long should each of the 400m efforts be performed at the 3k race pace?
+81,What type of rest should I take between each 400m rep during this cycling workout?
+81,Which muscle groups are primarily activated during this interval cycling exercise?
+81,What equipment do I need to perform the Cycling – Road/BikeErg workout?
+82,What is the warm-up routine I should follow before starting the 5x800m cycling interval workout?
+82,How should I maintain my effort during the 5x800m intervals to ensure I'm at my 5k pace?
+82,How long should I take for the 400m jog recoveries between each interval?
+82,What cool-down exercises are recommended after completing the 5x800m cycling workout?
+82,Which muscle groups will be primarily worked during this cycling exercise?
+83,What is the main goal of the Cycling – Road/BikeErg – VO2 Ramp to Failure exercise?
+83,How should I structure the ramp for this cycling exercise?
+83,Which muscle groups are primarily engaged during this workout?
+83,What type of equipment do I need for this exercise?
+83,How should I assess my performance in this VO2 ramp exercise?
+84,What is the purpose of the 4x4 VO2max Intervals workout on the rowing machine?
+84,How long should I warm up before starting the intervals?
+84,What heart rate or RPE level should I aim for during the 4-minute intervals?
+84,How long should my recovery periods be between each interval?
+84,What muscles are primarily activated during this rowing exercise?
+85,What is the primary purpose of the 5x3 VO2max intervals on the rowing machine?
+85,How should I structure my warm-up before starting the intervals?
+85,"What is the appropriate intensity level for the intervals, and what does RPE 9 mean?"
+85,"How long should I rest between each interval, and what is the significance of this rest period?"
+85,What should I include in my cool down after completing the workout?
+86,What is the main focus of the Rowing exercise on the Rower/Concept2?
+86,How long should each hard interval be during the workout?
+86,What muscles are primarily engaged during the Rowing exercise?
+86,What should I do between each hard interval?
+86,How can I ensure I maintain quality across the repetitions?
+87,What is the main focus of the rowing exercise using the Rower/Concept2?
+87,How long should each interval last during this rowing workout?
+87,What should my effort level be during the all-out intervals?
+87,Which muscle groups are worked during this rowing exercise?
+87,What steps should I take before and after the workout to ensure proper technique and recovery?
+88,What is the duration of each hard rowing interval in the Rowing exercise?
+88,How should I manage my effort during the 15 intervals to avoid fatigue?
+88,Which muscle groups are primarily activated during the rowing workout?
+88,What type of equipment do I need to perform the Rowing exercise?
+88,Can you explain the warm-up and cool-down process associated with this Rowing workout?
+89,What are the specific intervals for the Tabata rowing workout?
+89,How many rounds should I aim to complete during the rowing session?
+89,Which muscle groups are worked during this exercise?
+89,Is a warm-up required before starting the Tabata rowing workout?
+89,What type of equipment is needed to perform this exercise?
+90,What is the ideal grade to set for the rowing hill repeats exercise?
+90,How long should each uphill sprint last during this workout?
+90,What is the recommended recovery time between the sprints?
+90,What specific muscle groups are targeted during this rowing exercise?
+90,What posture should I maintain while performing the sprints on the Rower?
+91,What is the purpose of the Rowing – VO2max 6-min Time Trial?
+91,Which muscle groups are primarily worked during this rowing exercise?
+91,How long should I warm up before starting the time trial?
+91,What metrics should I record during the trial to track my performance?
+91,What should I do after completing the 6-minute time trial?
+92,What is the duration of the Fartlek rowing exercise?
+92,How should I alternate my intensity during the rowing session?
+92,Which muscle groups are primarily activated during this exercise?
+92,What type of equipment do I need for this workout?
+92,Can you explain how to maintain the correct form while rowing?
+93,What is the recommended pace for the 12x400m rowing intervals?
+93,How should I structure my warm-up before starting this rowing workout?
+93,What type of rest should I take between each 400m interval?
+93,Which muscle groups are specifically targeted by the rowing exercise?
+93,How long should I cool down after completing the intervals?
+94,What is the recommended pace for the 5x800m rowing intervals?
+94,How should I structure my warm-up and cool-down for this exercise?
+94,What muscle groups are activated during this rowing workout?
+94,How long should my recoveries be between each 800m interval?
+94,What type of equipment do I need for this rowing exercise?
+95,What is the purpose of the VO2 Ramp to Failure exercise on the Rower?
+95,What muscle groups are primarily activated during this rowing exercise?
+95,How should I warm up before starting the VO2 Ramp to Failure?
+95,What is the suggested pace or power increment during the ramp?
+95,How do I determine when to stop the exercise during the ramp?
+96,What is the recommended duration for the warm-up prior to the SkiErg exercise?
+96,How many intervals are included in the SkiErg – Double Pole workout?
+96,What percentage of HRmax should I aim for during the 4-minute intervals?
+96,"What type of recovery is recommended between the intervals, and how long should it last?"
+96,Which muscle groups are primarily targeted during the SkiErg – Double Pole exercise?
+97,What is the primary focus of the SkiErg – Double Pole exercise?
+97,How long should I perform each interval during the workout?
+97,What is the recommended RPE for the intervals?
+97,What muscle groups are activated during this exercise?
+97,How long should my warm-up and cool-down be for this workout?
+98,What is the main focus of the SkiErg – Double Pole exercise?
+98,How long should each hard interval last during the workout?
+98,What muscles are primarily activated by the SkiErg – Double Pole exercise?
+98,What should I do between the hard segments of the workout?
+98,Is a warm-up necessary before starting the SkiErg – Double Pole intervals?
+99,What is the purpose of doing the SkiErg double pole exercise in intervals?
+99,How should I warm up before starting the 10x1 minute intervals?
+99,What is the appropriate intensity level to aim for during each interval of the SkiErg exercise?
+99,Which muscle groups will be activated when I perform the SkiErg double pole exercise?
+99,What should I do to cool down after completing the SkiErg workout?
+100,What is the duration of each hard interval in the SkiErg exercise?
+100,Which muscle groups are primarily activated during the SkiErg double pole interval workout?
+100,How should I warm up before starting the SkiErg exercise?
+100,What should I focus on to avoid blowing up early during the intervals?
+100,What is the recommended recovery time between each hard interval?
+101,What is the duration and structure of the SkiErg Double Pole Tabata workout?
+101,How many rounds should I perform for the SkiErg Double Pole exercise?
+101,What muscle groups are activated during the SkiErg Double Pole Tabata workout?
+101,What type of equipment do I need for the SkiErg exercise?
+101,What should I do before and after the SkiErg workout?
+102,What is the appropriate grade to set on the SkiErg for the hill repeats exercise?
+102,How long should each uphill sprint last during the SkiErg workout?
+102,What is the recommended recovery time between each sprint in this exercise?
+102,Which muscle groups are primarily activated by the SkiErg double pole hill repeats?
+102,Can you provide instructions on maintaining posture during the SkiErg exercise?
+103,What specific muscles does the SkiErg exercise engage during the time trial?
+103,Can you provide details on how to properly warm up before starting the SkiErg time trial?
+103,"How do I record average pace, power, and heart rate during the 6-minute test?"
+103,What is the recommended cool down routine after completing the SkiErg time trial?
+103,"Is this exercise suitable for improving overall endurance and if so, how?"
+104,What equipment do I need to perform the SkiErg – Double Pole – Fartlek 30/60 exercise?
+104,Which muscle groups are activated during this exercise?
+104,How long should I perform the SkiErg – Double Pole – Fartlek 30/60 after warming up?
+104,Can you explain the structure of the intervals for this exercise?
+104,What is the main focus of the SkiErg – Double Pole – Fartlek 30/60 workout?
+105,What is the recommended warm-up routine before starting the SkiErg exercise?
+105,How long is each interval during the SkiErg workout?
+105,What pace should I aim for during the 12x400m intervals on the SkiErg?
+105,What type of recovery is suggested between each SkiErg interval?
+105,Which muscle groups are primarily engaged during the SkiErg – Double Pole exercise?
+106,What is the proper warm-up routine before starting the SkiErg double pole exercise?
+106,How should I pace myself during the 5x800m intervals for optimal endurance training?
+106,What type of recovery should I do after each 800m interval?
+106,Which muscle groups will be engaged while performing the SkiErg double pole workout?
+106,What should I include in my cool down after completing the exercise?
+107,What is the purpose of the SkiErg – Double Pole – VO2 Ramp to Failure exercise?
+107,Which muscle groups are primarily activated during the SkiErg – Double Pole exercise?
+107,How should I adjust the pace during the SkiErg – Double Pole workout?
+107,What should I do before starting the SkiErg – Double Pole exercise?
+107,How do I determine when to stop the SkiErg – Double Pole exercise?
+108,What is the structure of the 4x4 VO2max intervals on the AirBike?
+108,How long should I warm up before starting the intervals?
+108,What heart rate or effort level should I aim for during the 4-minute intervals?
+108,How long should my recovery periods be between each set of intervals?
+108,What muscle groups will benefit the most from this exercise?
+109,What is the recommended warm-up duration before starting the AirBike intervals?
+109,How long should each interval last during the 5x3 VO2max session?
+109,"What is the intensity level I should aim for during the intervals, expressed as RPE?"
+109,What muscle groups are activated while performing the AirBike exercise?
+109,How much rest time should I take between each interval?
+110,What is the structure of the workout on the AirBike?
+110,How long should I warm up before starting the 6x2 intervals?
+110,What pace should I aim for during the hard intervals?
+110,What muscle groups does the AirBike workout target?
+110,Is there a specific rest period between the hard intervals?
+111,What is the primary goal of the AirBike workout?
+111,What muscles are targeted during the AirBike exercise?
+111,How should I structure my warm up before starting the intervals?
+111,What intensity level should I aim for during the 1-minute intervals?
+111,How long should I cool down after completing the workout?
+112,What is the recommended warm-up before starting the AirBike workout?
+112,How should I structure the intervals during the 15x30s On/30s Off session?
+112,Which muscle groups are primarily targeted by the AirBike exercise?
+112,What should I focus on to maintain a good rhythm throughout the workout?
+112,Is there a specific cool down routine I should follow after completing the exercise?
+113,What is the structure of the Tabata session on the AirBike?
+113,How long should I rest between rounds during the AirBike Tabata?
+113,Which muscle groups are activated when using the AirBike for this exercise?
+113,How many rounds can I perform in the AirBike Tabata workout?
+113,What should I do after completing the AirBike Tabata workout?
+114,What is the appropriate grade to set for the AirBike during the hill repeats?
+114,How long should each uphill sprint last during the workout?
+114,What should I do for recovery between sprints?
+114,Which muscle groups are engaged while performing the AirBike hill repeats?
+114,What is the recommended posture while using the AirBike for this exercise?
+115,What is the primary goal of the VO2max 6-minute time trial on the AirBike?
+115,Which muscle groups are mainly targeted when performing this exercise?
+115,What should I do before starting the 6-minute time trial on the AirBike?
+115,How can I measure my performance during the time trial?
+115,What steps should I take after completing the exercise?
+116,What is the ideal duration for the AirBike/Assault Bike Fartlek workout?
+116,How should I structure the pace during the 30/60 intervals?
+116,Which muscle groups are engaged when performing the AirBike workout?
+116,Is it necessary to warm up before starting the Fartlek session?
+116,"Can I vary the terrain while doing the AirBike workout, and how should that affect my approach?"
+117,What is the purpose of doing 12x400m intervals on the AirBike?
+117,How should I warm up before starting the 12x400m workout?
+117,What pace should I aim for during the 400m intervals?
+117,How long should I rest between each 400m interval?
+117,Which muscle groups are activated while using the AirBike for this exercise?
+118,What is the primary focus of the AirBike exercise with the specified intervals?
+118,What is the recommended recovery activity between the 800m intervals?
+118,How should I pace myself during the 5x800m intervals?
+118,Which muscle groups are primarily engaged during the AirBike workout?
+118,What routine should I follow after completing the intervals to cool down?
+119,What type of exercise is the AirBike/Assault Bike VO2 Ramp to Failure?
+119,Which muscle groups are activated during this exercise?
+119,How do I set up the ramp for the AirBike workout?
+119,How long should each ramp interval last during the workout?
+119,What should I do after reaching my final step in the exercise?
+120,What is the duration of each interval in the Stair Climb/Stairmill exercise?
+120,How long should I warm up before starting the intervals?
+120,What intensity level is recommended during the intervals for the Stair Climb exercise?
+120,What muscle groups are primarily worked during the Stair Climb/Stairmill intervals?
+120,How long should I cool down after completing the Stair Climb exercise?
+121,How long should I warm up before starting the Stair Climb intervals?
+121,What is the recommended intensity level for the 5x3 min intervals?
+121,What muscle groups are engaged during the Stair Climb exercise?
+121,How long should I take to recover between each of the 5 intervals?
+121,What is the total duration of the workout including warm-up and cool down?
+122,What is the warm-up routine for the Stair Climb/Stairmill exercise?
+122,How long should each hard interval last during this workout?
+122,What is the recommended rest duration between intervals?
+122,Which major muscle groups are activated by the Stair Climb/Stairmill exercise?
+122,How can I ensure I maintain quality across all repetitions during this workout?
+123,What are the specific instructions for warming up before the Stair Climb exercise?
+123,How do I maintain a controlled effort during the 10x1 interval sessions on the stairmill?
+123,What is the recommended intensity level (RPE) for the all-out minutes of this exercise?
+123,How should I cool down after completing the Stair Climb workout?
+123,Which muscle groups are primarily activated during the Stair Climb exercise?
+124,What does the '15x30s On/30s Off' mean for the Stair Climb exercise?
+124,Which muscle groups are primarily activated during the Stair Climb/Stairmill activity?
+124,How should I prepare my body before starting the Stair Climb workout?
+124,Why is it important to keep a high cadence while doing the Stair Climb?
+124,What should I do after completing the Stair Climb exercise to cool down?
+125,What is the structure of the Stair Climb Tabata workout including timing for hard and easy intervals?
+125,"How many rounds should I perform during the Stair Climb exercise, and what is the rest period between rounds?"
+125,Which muscle groups are primarily targeted during the Stair Climb/Stairmill exercise?
+125,What is the purpose of the warm-up before starting the Stair Climb Tabata workout?
+125,How should I cool down after completing the Stairmill Tabata workout?
+126,What is the recommended grade for the Stair Climb/Stairmill exercise?
+126,How long should each uphill sprint last during the workout?
+126,"What type of recovery should I do between sprints, and how long should it last?"
+126,Which muscle groups will be activated by the Stair Climb/Stairmill hill repeats?
+126,What posture should I maintain while performing the sprints?
+127,What is the primary purpose of the Stair Climb/Stairmill exercise?
+127,How long should I sustain my effort during the time trial?
+127,What muscles are primarily worked during this exercise?
+127,Can you provide warm-up suggestions before starting the time trial?
+127,What metrics should I record at the end of the exercise?
+128,What does the Fartlek style of training involve for this exercise?
+128,How long should I perform the Stair Climb/Stairmill Fartlek workout?
+128,Which muscle groups are being engaged during this exercise?
+128,What is the recommended warm-up duration before starting this workout?
+128,Is it necessary to vary the terrain while performing this exercise?
+129,What is the main focus of the Stair Climb/Stairmill exercise?
+129,How often should I jog between the 400m intervals during this workout?
+129,Which muscle groups does the Stair Climb exercise target?
+129,What pace should I aim for during the 400m intervals?
+129,What should I include in my warm-up and cool-down for this workout?
+130,What is the purpose of the 5x800m intervals in this exercise?
+130,How should I warm up before starting the Stair Climb/Stairmill intervals?
+130,What is the recommended recovery method between each 800m interval?
+130,Which muscle groups will be activated during this workout?
+130,How can I ensure that I maintain even splits during the 5x800m intervals?
+131,What is the main purpose of the Stair Climb/Stairmill exercise?
+131,How should I set up the ramp for this exercise?
+131,What muscle groups will be activated during this activity?
+131,How do I determine when to stop the exercise?
+131,Is it necessary to include a warm-up before starting this exercise?
+132,What is the recommended duration for the warm-up before starting the Jump Rope intervals?
+132,How many sets and intervals should I perform during the Jump Rope – 4x4 VO2max workout?
+132,What intensity level should I aim for during the 4-minute jump rope intervals?
+132,How long should my recovery period be between each set of intervals?
+132,What muscle groups are primarily activated during this Jump Rope exercise?
+133,What is the duration of the warm-up before starting the Jump Rope intervals?
+133,How long should each interval of the Jump Rope exercise last?
+133,"What is the recommended intensity level for the intervals, in terms of RPE?"
+133,What muscle groups will be activated during the Jump Rope exercise?
+133,How long should the cool down be after completing the Jump Rope workout?
+134,What type of exercise is the Jump Rope – 6x2 Hard/Equal Rest?
+134,How long should I perform each hard jump rope interval?
+134,What equipment do I need for this exercise?
+134,Which muscle groups are activated during the jump rope exercise?
+134,What should I do during the rest period between intervals?
+135,What is the duration of each interval during the Jump Rope exercise?
+135,How long should I rest between each 1-minute jump interval?
+135,Which muscle groups will be activated when performing Jump Rope – 10x1 On/1 Off?
+135,What should my perceived exertion be during the all-out intervals?
+135,Is a warm-up required before starting the Jump Rope session?
+136,What is the structure of the Jump Rope exercise?
+136,Which muscle groups are primarily worked during this exercise?
+136,How long should the 'on' and 'off' intervals be?
+136,What should I do before and after the Jump Rope workout?
+136,What type of fitness is this Jump Rope exercise focused on?
+137,What specific duration should I perform the jumping rope exercise in the Tabata format?
+137,How many rounds of the Jump Rope Tabata should I aim for during my workout?
+137,What muscle groups will be activated when I do the Jump Rope – Tabata 8x20/10?
+137,How long should I rest between rounds of the Jump Rope exercise?
+137,Is a warm-up necessary before starting the Jump Rope Tabata workout?
+138,What is the recommended grade for the hill repeats?
+138,How long should each uphill sprint last during the exercise?
+138,What muscle groups are activated by the Jump Rope – Hill Repeats?
+138,What should I do during the recovery period between sprints?
+138,How should my posture be while performing this exercise?
+139,What is the primary goal of the Jump Rope – VO2max 6-min Time Trial?
+139,Which muscle groups are primarily activated during the jump rope exercise?
+139,What type of warm-up should I do before beginning the time trial?
+139,How long should I sustain my effort during the Jump Rope time trial?
+139,What metrics should I record after completing the exercise?
+140,What is the duration for the Jump Rope – Fartlek 30/60 exercise?
+140,Which muscle groups does the Jump Rope – Fartlek 30/60 primarily activate?
+140,What type of equipment do I need for the Jump Rope – Fartlek 30/60 exercise?
+140,What is the structure of the intervals in the Jump Rope – Fartlek 30/60 workout?
+140,What should my form be like during the Jump Rope – Fartlek 30/60 exercise?
+141,What is the recommended pace for the 12x400m jump rope exercise?
+141,How long should the rest period be between each 400m interval?
+141,Which muscle groups are primarily activated during this jump rope workout?
+141,Is a warm-up necessary before starting the jump rope intervals?
+141,What should I do to cool down after completing the workout?
+142,What is the goal pace for the 5x800m jump rope intervals?
+142,What type of recovery is suggested between intervals?
+142,Which muscle groups will be engaged during the jump rope exercise?
+142,How should I warm up before starting this jump rope workout?
+142,What should I do after completing the jump rope intervals?
+143,What is the primary goal of the Jump Rope – VO2 Ramp to Failure exercise?
+143,How should I structure the ramp during the Jump Rope exercise?
+143,Which muscle groups are primarily activated during this exercise?
+143,What equipment do I need to perform the Jump Rope – VO2 Ramp to Failure?
+143,What should I do after my warm-up for this exercise?
+144,What is the recommended warm-up duration before starting the freestyle intervals?
+144,How long should each interval last during the 4x4 VO2max session?
+144,What heart rate percentage should I aim for during the intervals?
+144,How long are the recovery periods between each interval?
+144,What muscle groups are primarily activated while performing this swimming exercise?
+145,What is the recommended duration for the warm-up before starting the 5x3 intervals?
+145,How intense should each interval be rated on the RPE scale?
+145,What is the duration of the easy rest period between each interval?
+145,Which muscle groups are activated during this freestyle swimming exercise?
+145,How long should I cool down after completing the intervals?
+146,What is the duration of each hard interval in the freestyle swimming exercise?
+146,How long should I rest between each hard interval during the workout?
+146,Which muscle groups are activated during this swimming exercise?
+146,What type of activity is this freestyle swimming workout classified as?
+146,Are there any specific instructions for warming up before starting this exercise?
+147,What is the primary focus of the Swimming – Freestyle – 10x1 On/1 Off exercise?
+147,How long should I swim at all-out effort during each interval?
+147,What is the recommended rest period between each interval?
+147,Which muscle groups are primarily activated by this exercise?
+147,What should I do before and after completing the intervals?
+148,What is the structure of the freestyle swimming session?
+148,How long should I swim hard and rest during the workout?
+148,Which muscle groups does this swimming exercise target?
+148,What should I do before and after the swimming workout?
+148,What is important to maintain throughout the interval workout?
+149,What is the structure of the Tabata workout for freestyle swimming?
+149,Which muscle groups are primarily engaged during the freestyle Tabata workout?
+149,How should I prepare my body before starting the freestyle Tabata session?
+149,What is the recommended duration for each high-intensity swim and rest period?
+149,How many rounds should I aim for and what is the rest period in between rounds?
+150,What is the purpose of the freestyle hill repeats exercise in swimming?
+150,How long should each uphill sprint last during this workout?
+150,What recovery method should I use between sprints and how long should it take?
+150,Which muscle groups are primarily activated during freestyle hill repeats?
+150,What should my posture be like while performing this exercise?
+151,What is the primary goal of the 6-minute freestyle time trial in swimming?
+151,Which muscle groups are activated during this swimming exercise?
+151,What should I do to prepare before starting the 6-minute time trial?
+151,How should I cool down after completing the freestyle trial?
+151,What metrics should I record during the 6-minute time trial to evaluate my performance?
+152,What is the duration of the Swimming – Freestyle – Fartlek 30/60 workout?
+152,How should I alternate my pacing during the session?
+152,Which muscle groups are activated while performing this exercise?
+152,What type of equipment do I need for this workout?
+152,What should I do before starting the Fartlek swimming session?
+153,What is the goal pace for the 12x400m intervals in this swimming workout?
+153,How long should I jog between each 400m swim rep?
+153,Which muscle groups will be primarily engaged during this freestyle exercise?
+153,Can you describe the full structure of this swimming workout including warm-up and cool-down?
+153,Is this swimming workout designed for endurance training or strength building?
+154,What is the recommended warm-up routine before starting the freestyle swimming exercise?
+154,How should I pace myself during the 5x800m intervals in this workout?
+154,What is the duration of the recovery jog between each 800m swim?
+154,Which muscle groups are primarily targeted by this swimming workout?
+154,What cool down activities should I include after completing the session?
+155,What is the main goal of the Freestyle VO2 Ramp to Failure exercise?
+155,How should I progress the intensity during the VO2 Ramp to Failure swimming?
+155,Which muscle groups are primarily activated when performing this exercise?
+155,What equipment do I need to perform the Freestyle VO2 Ramp to Failure?
+155,What should I do after the warm-up before starting the ramp in this exercise?
